@@ -5,7 +5,7 @@ This is my NYC NO₂ Air Quality Prediction Capstone
 Predicting neighborhood-level Nitrogen Dioxide (NO₂) concentrations in parts per billion (ppb) across New York City using geographic levels, seasonal measurement periods, and year.
 
 ## Live Demo
-- **Interactive App:** [Launch Streamlit App](https://your-app-name.streamlit.app) *(replace with your live URL)*
+- **Interactive App:** [Launch Streamlit App]([https://your-app-name.streamlit.app](https://capstone-cs383-ghanie-annifa.streamlit.app/))
 
 ## Overview
 Nitrogen dioxide (NO₂) is a key urban air quality indicator associated with traffic and seasonal heating patterns. Built as a CS 383 Data Science capstone project, this end-to-end machine learning pipeline explores NYC air quality data and evaluates how well neighborhood location, season, and year predict NO₂ concentrations (ppb).
